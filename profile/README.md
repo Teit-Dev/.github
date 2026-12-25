@@ -58,8 +58,8 @@ We build software for clients in any country and make products under our own nam
 
 ## What we build for clients
 
-- **Mobile apps** in Flutter, from the first screen to the App Store and Google Play
-- **Web systems** in Go: [CRM and automation](https://teit.dev/en/solutions/automation/), [online stores](https://teit.dev/en/solutions/commerce/), [marketplaces](https://teit.dev/en/solutions/marketplace/), [AI assistants](https://teit.dev/en/solutions/ai/)
+- **Mobile apps** for iPhone and Android, from the first screen to the App Store and Google Play
+- **Web systems**: [CRM and automation](https://teit.dev/en/solutions/automation/), [online stores](https://teit.dev/en/solutions/commerce/), [marketplaces](https://teit.dev/en/solutions/marketplace/), [AI assistants](https://teit.dev/en/solutions/ai/)
 - **Ready systems** set up for your company: [parking](https://teit.dev/en/solutions/parking/), [business centers](https://teit.dev/en/solutions/business-center/), [estimates](https://teit.dev/en/solutions/estimates/), [HR](https://teit.dev/en/solutions/hr/), [face access](https://teit.dev/en/solutions/innovation-center/)
 - **[Rescue of apps written with AI](https://teit.dev/en/rescue/)**: audit, repair and release
 
@@ -81,8 +81,8 @@ We build software for clients in any country and make products under our own nam
 
 ### Что мы делаем для клиентов
 
-- **Мобильные приложения** на Flutter: от первого экрана до App Store и Google Play
-- **Веб-системы** на Go: [CRM и автоматизация](https://teit.dev/ru/solutions/automation/), [интернет-магазины](https://teit.dev/ru/solutions/commerce/), [маркетплейсы](https://teit.dev/ru/solutions/marketplace/), [ИИ-ассистенты](https://teit.dev/ru/solutions/ai/)
+- **Мобильные приложения** для iPhone и Android: от первого экрана до App Store и Google Play
+- **Веб-системы**: [CRM и автоматизация](https://teit.dev/ru/solutions/automation/), [интернет-магазины](https://teit.dev/ru/solutions/commerce/), [маркетплейсы](https://teit.dev/ru/solutions/marketplace/), [ИИ-ассистенты](https://teit.dev/ru/solutions/ai/)
 - **Готовые системы** с настройкой под вашу компанию: [парковки](https://teit.dev/ru/solutions/parking/), [бизнес-центры](https://teit.dev/ru/solutions/business-center/), [сметы](https://teit.dev/ru/solutions/estimates/), [кадры](https://teit.dev/ru/solutions/hr/), [доступ по лицу](https://teit.dev/ru/solutions/innovation-center/)
 - **[Спасение приложений, написанных ИИ](https://teit.dev/ru/rescue/)**: аудит, исправления и публикация
 
