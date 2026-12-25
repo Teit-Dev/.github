@@ -1,13 +1,8 @@
 <div align="center">
 
-<a href="https://teit.dev">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://teit.dev/logo-light.svg">
-    <img src="https://teit.dev/logo.svg" alt="Teit dev" height="56">
-  </picture>
-</a>
+# Teit dev
 
-### Mobile apps, web systems and products of our own
+**Mobile apps, web systems and products of our own**
 
 Software studio in Bishkek, Kyrgyzstan. We work remotely with clients anywhere.
 
@@ -23,15 +18,17 @@ Software studio in Bishkek, Kyrgyzstan. We work remotely with clients anywhere.
   <img src="https://raw.githubusercontent.com/Teit-Dev/.github/main/profile/images/kytsphere.jpg" alt="Kytsphere: folders of notes bloom as flowers above a night lake, with a pagoda, lanterns and cherry trees" width="100%">
 </a>
 
+<br>
+
 **Your notes, floating in a living world.** Open a folder of Markdown notes and step inside it: above an ocean, under the northern lights, by the rings of Saturn. 54 places, an editor, search and questions to your own notes. The files stay in your folder.
 
 Free for personal use, English and Russian. **[Open it in the browser](https://kytsphere.teit.dev/en)**
 
 ## More of our products
 
-| | What it does | |
+| Product | What it does | Link |
 | :-- | :-- | :-- |
-| **Kyrgyz MCP** | The Kyrgyz language for AI assistants: spelling, word forms, numbers and dates in words, a dictionary. Open source. | [Try it](https://kyrgyz-mcp.teit.dev/en/) · [Code](https://github.com/Teit-Dev/kyrgyz-mcp) |
+| **Kyrgyz&nbsp;MCP** | The Kyrgyz language for AI assistants: spelling, word forms, numbers and dates in words, a dictionary. Open source. | [Try&nbsp;it](https://kyrgyz-mcp.teit.dev/en/)<br>[Code](https://github.com/Teit-Dev/kyrgyz-mcp) |
 | **Teit QR** | QR codes with a logo, a frame and an artistic background, right in the browser. | [Open](https://qr.teit.dev) |
 | **Teit Tools** | Free calculators for business and home. | [Open](https://tools.teit.dev) |
 
